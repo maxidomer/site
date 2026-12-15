@@ -1,0 +1,27 @@
+[
+  {
+    "id": "motor",
+    "title": "Мотор на велосипеде",
+    "category": "HARDWARE / DIY",
+    "icon": "construction",
+    "desc": "Проект по установке и настройке мотора на велосипед: идея, подбор компонентов и сборка.",
+    "tag": "ВЕЛО · МЕХАНИКА"
+  },
+  {
+    "id": "ai",
+    "title": "Тренировка кастомного ИИ",
+    "category": "AI / EXPERIMENTS",
+    "icon": "smart_toy",
+    "desc": "Эксперименты с обучением и настройкой собственного ИИ под конкретные задачи.",
+    "tag": "AI PROJECT"
+  },
+  {
+    "id": "windowpixel",
+    "title": "WindowPixel",
+    "category": "PYTHON / OPEN SOURCE",
+    "icon": "grid_on",
+    "desc": "Набор Python-библиотек для пиксельной графики, рисования, ввода и работы с пиксельными данными.",
+    "tag": "PYTHON LIBRARIES",
+    "url": "https://github.com/maxidomer/windowpixel"
+  }
+]
