@@ -1,7 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b875ff"/><stop offset=".55" stop-color="#6d43ef"/><stop offset="1" stop-color="#59e7ff"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="5"/></filter></defs>
-<rect width="128" height="128" rx="30" fill="#090611"/>
-<circle cx="72" cy="54" r="39" fill="#8c54ff" opacity=".28" filter="url(#s)"/>
-<path d="M34 88V38h12l18 28 18-28h12v50H82V58L67 81h-6L46 58v30H34Z" fill="url(#g)"/>
-<circle cx="101" cy="25" r="4" fill="#65e6ff"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_1" data-name="Слой_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <!-- Generator: Adobe Illustrator 30.7.0, SVG Export Plug-In . SVG Version: 2.1.4 Build 114)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #090611;
+      }
+
+      .st1 {
+        filter: url(#s);
+        isolation: isolate;
+        opacity: .28;
+      }
+
+      .st2 {
+        fill: url(#_Безымянный_градиент_61);
+      }
+
+      .st3 {
+        fill: #8c54ff;
+      }
+
+      .st4 {
+        fill: url(#_Безымянный_градиент_612);
+      }
+
+      .st5 {
+        fill: url(#_Безымянный_градиент_613);
+      }
+
+      .st6 {
+        fill: url(#_Безымянный_градиент_615);
+      }
+
+      .st7 {
+        fill: url(#_Безымянный_градиент_611);
+      }
+
+      .st8 {
+        fill: url(#_Безымянный_градиент_616);
+      }
+
+      .st9 {
+        fill: url(#_Безымянный_градиент_614);
+      }
+
+      .st10 {
+        fill: url(#_Безымянный_градиент_10);
+      }
+    </style>
+    <filter id="s">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <linearGradient id="_Безымянный_градиент_10" data-name="Безымянный градиент 10" x1="-880.39" y1="595.82" x2="-879.39" y2="594.82" gradientTransform="translate(52839 29813) scale(60 -50)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b875ff"/>
+      <stop offset=".55" stop-color="#6d43ef"/>
+      <stop offset="1" stop-color="#2a2c69"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_61" data-name="Безымянный градиент 61" x1="50.62" y1="89.29" x2="61.79" y2="89.29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b875ff"/>
+      <stop offset=".55" stop-color="#6d43ef"/>
+      <stop offset="1" stop-color="#2a2c69"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_611" data-name="Безымянный градиент 61" x1="62.94" y1="89.31" x2="76.6" y2="89.31" xlink:href="#_Безымянный_градиент_61"/>
+    <linearGradient id="_Безымянный_градиент_612" data-name="Безымянный градиент 61" x1="76" y1="91.13" x2="82.76" y2="91.13" xlink:href="#_Безымянный_градиент_61"/>
+    <linearGradient id="_Безымянный_градиент_613" data-name="Безымянный градиент 61" x1="85.11" y1="88.97" x2="97.62" y2="88.97" xlink:href="#_Безымянный_градиент_61"/>
+    <linearGradient id="_Безымянный_градиент_614" data-name="Безымянный градиент 61" x1="101.2" y1="81.55" x2="104.19" y2="81.55" xlink:href="#_Безымянный_градиент_61"/>
+    <linearGradient id="_Безымянный_градиент_615" data-name="Безымянный градиент 61" x1="101.5" y1="91.91" x2="103.91" y2="91.91" xlink:href="#_Безымянный_градиент_61"/>
+    <linearGradient id="_Безымянный_градиент_616" data-name="Безымянный градиент 61" x1="106.95" y1="91.91" x2="119.9" y2="91.91" xlink:href="#_Безымянный_градиент_61"/>
+  </defs>
+  <rect class="st0" width="128" height="128" rx="30" ry="30"/>
+  <g class="st1">
+    <circle class="st3" cx="55.5" cy="55.5" r="55.5"/>
+  </g>
+  <path class="st10" d="M15.74,71.82V21.82h12l18,28,18-28h12v50h-12v-30l-15,23h-6l-15-23v30h-12Z"/>
+  <g>
+    <path class="st2" d="M57.08,88.08c-2.55-.99-3.67-1.83-3.67-3.56,0-1.26.96-2.76,3.48-2.76,1.67,0,2.9.55,3.5.88l.66-1.94c-.82-.47-2.19-.9-4.08-.9-3.59,0-5.97,2.13-5.97,5.01,0,2.6,1.86,4.16,4.87,5.23,2.49.96,3.48,1.94,3.48,3.67,0,1.86-1.42,3.15-3.86,3.15-1.64,0-3.2-.55-4.27-1.2l-.6,2c.99.66,2.93,1.18,4.71,1.18,4.35,0,6.46-2.46,6.46-5.31s-1.59-4.22-4.71-5.42Z"/>
+    <polygon class="st7" points="76.6 80.08 62.94 80.08 62.94 82.11 68.55 82.11 68.55 98.53 70.96 98.53 70.96 82.11 76.6 82.11 76.6 80.08"/>
+    <rect class="st4" x="76" y="90.24" width="6.76" height="1.78"/>
+    <path class="st5" d="M97.51,79.1h-2.41v7.91h-.05c-.6-1.07-1.97-2.03-4-2.03-3.23,0-5.97,2.71-5.94,7.12,0,4.02,2.46,6.73,5.67,6.73,2.16,0,3.78-1.12,4.52-2.6h.05l.11,2.3h2.16c-.08-.9-.11-2.25-.11-3.42v-16.01ZM95.1,92.98c0,.38-.03.71-.11,1.04-.44,1.81-1.92,2.87-3.53,2.87-2.6,0-3.91-2.22-3.91-4.9,0-2.93,1.48-5.12,3.97-5.12,1.81,0,3.12,1.26,3.48,2.79.08.3.11.71.11,1.01v2.3Z"/>
+    <path class="st9" d="M102.71,80.06c-.88,0-1.51.66-1.51,1.51s.6,1.48,1.45,1.48c.96,0,1.56-.66,1.53-1.48,0-.85-.57-1.51-1.48-1.51Z"/>
+    <rect class="st6" x="101.5" y="85.28" width="2.41" height="13.25"/>
+    <path class="st8" d="M113.52,84.98c-3.67,0-6.57,2.6-6.57,7.04,0,4.19,2.76,6.82,6.35,6.82,3.2,0,6.6-2.13,6.6-7.04,0-4.05-2.57-6.82-6.38-6.82ZM113.41,97.03c-2.35,0-4.02-2.19-4.02-5.09,0-2.52,1.23-5.15,4.08-5.15s3.97,2.85,3.97,5.09c0,2.98-1.72,5.15-4.02,5.15Z"/>
+  </g>
 </svg>
